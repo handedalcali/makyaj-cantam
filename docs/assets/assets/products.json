@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "name": "Fondöten",
+    "category": "Yüz",
+    "price": 249.9,
+    "image": "assets/images/foundation.png",
+    "description": "Orta kapatıcılı, günlük makyaj için kullanılabilecek sıvı fondöten."
+  },
+  {
+    "id": 2,
+    "name": "Kapatıcı",
+    "category": "Yüz",
+    "price": 149.9,
+    "image": "assets/images/concealer.png",
+    "description": "Göz altı ve küçük renk farklılıkları için aplikatörlü kapatıcı."
+  },
+  {
+    "id": 3,
+    "name": "Pembe Allık",
+    "category": "Yüz",
+    "price": 129.9,
+    "image": "assets/images/blush.png",
+    "description": "Yanaklara hafif pembe renk veren toz allık."
+  },
+  {
+    "id": 4,
+    "name": "Kompakt Pudra",
+    "category": "Yüz",
+    "price": 169.9,
+    "image": "assets/images/powder.png",
+    "description": "Makyajı sabitlemek için kullanılan kompakt pudra."
+  },
+  {
+    "id": 5,
+    "name": "Hacim Veren Maskara",
+    "category": "Göz",
+    "price": 169.9,
+    "image": "assets/images/mascara.png",
+    "description": "Kirpikleri belirginleştirmek için siyah maskara."
+  },
+  {
+    "id": 6,
+    "name": "Likit Eyeliner",
+    "category": "Göz",
+    "price": 119.9,
+    "image": "assets/images/eyeliner.png",
+    "description": "İnce uçlu siyah likit eyeliner."
+  },
+  {
+    "id": 7,
+    "name": "Far Paleti",
+    "category": "Göz",
+    "price": 289.9,
+    "image": "assets/images/palette.png",
+    "description": "Günlük makyaja uygun altı farklı doğal tonda far paleti."
+  },
+  {
+    "id": 8,
+    "name": "Kaş Kalemi",
+    "category": "Göz",
+    "price": 89.9,
+    "image": "assets/images/brow.png",
+    "description": "Kahverengi kaş kalemi, kaşları şekillendirmek için kullanılır."
+  },
+  {
+    "id": 9,
+    "name": "Mat Ruj",
+    "category": "Dudak",
+    "price": 149.9,
+    "image": "assets/images/lipstick.png",
+    "description": "Kırmızı tonlu, mat bitişli ruj."
+  },
+  {
+    "id": 10,
+    "name": "Dudak Parlatıcısı",
+    "category": "Dudak",
+    "price": 139.9,
+    "image": "assets/images/gloss.png",
+    "description": "Hafif pembe tonlu parlak bitişli dudak parlatıcısı."
+  },
+  {
+    "id": 11,
+    "name": "Dudak Kalemi",
+    "category": "Dudak",
+    "price": 79.9,
+    "image": "assets/images/lipliner.png",
+    "description": "Dudak çizgisini belirginleştirmek için doğal renkli kalem."
+  },
+  {
+    "id": 12,
+    "name": "Renkli Dudak Balmı",
+    "category": "Dudak",
+    "price": 99.9,
+    "image": "assets/images/balm.png",
+    "description": "Günlük kullanıma uygun hafif renk veren dudak balmı."
+  },
+  {
+    "id": 13,
+    "name": "Nemlendirici Krem",
+    "category": "Cilt Bakımı",
+    "price": 199.9,
+    "image": "assets/images/moisturizer.png",
+    "description": "Günlük bakım rutininde kullanılan yüz nemlendiricisi."
+  },
+  {
+    "id": 14,
+    "name": "Yüz Serumu",
+    "category": "Cilt Bakımı",
+    "price": 249.9,
+    "image": "assets/images/serum.png",
+    "description": "Damlalıklı şişede günlük yüz bakım serumu."
+  },
+  {
+    "id": 15,
+    "name": "Yüz Temizleme Jeli",
+    "category": "Cilt Bakımı",
+    "price": 129.9,
+    "image": "assets/images/cleanser.png",
+    "description": "Yüz temizliğinde kullanılan jel formda ürün."
+  },
+  {
+    "id": 16,
+    "name": "Güneş Kremi",
+    "category": "Cilt Bakımı",
+    "price": 219.9,
+    "image": "assets/images/sunscreen.png",
+    "description": "Günlük bakım için krem formunda güneş koruyucu."
+  },
+  {
+    "id": 17,
+    "name": "Saç Maskesi",
+    "category": "Saç Bakımı",
+    "price": 209.9,
+    "image": "assets/images/hair_mask.png",
+    "description": "Saç bakım rutininde kullanılan durulanan maske."
+  },
+  {
+    "id": 18,
+    "name": "Şampuan",
+    "category": "Saç Bakımı",
+    "price": 129.9,
+    "image": "assets/images/shampoo.png",
+    "description": "Günlük saç temizliği için şampuan."
+  },
+  {
+    "id": 19,
+    "name": "Saç Kremi",
+    "category": "Saç Bakımı",
+    "price": 149.9,
+    "image": "assets/images/conditioner.png",
+    "description": "Saç yıkama sonrasında kullanılan durulanan bakım kremi."
+  },
+  {
+    "id": 20,
+    "name": "Saç Bakım Yağı",
+    "category": "Saç Bakımı",
+    "price": 169.9,
+    "image": "assets/images/hair_oil.png",
+    "description": "Saç uçlarına uygulanabilen bakım yağı."
+  }
+]
