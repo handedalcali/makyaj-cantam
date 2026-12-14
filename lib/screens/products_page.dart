@@ -37,6 +37,18 @@ class _ProductsPageState extends State<ProductsPage> {
 
   @override
   Widget build(BuildContext context) {
+    // Ekran genişliğine göre sütun sayısı ve kenar boşluğu.
+    final width = MediaQuery.sizeOf(context).width;
+    int columns = 2;
+    if (width < 330) {
+      columns = 1;
+    } else if (width >= 900) {
+      columns = 4;
+    } else if (width >= 600) {
+      columns = 3;
+    }
+    final sidePadding = width > 1100 ? (width - 1100) / 2 + 12 : 12.0;
+
     // Arama ve kategori filtresi aynı anda uygulanır.
     final filteredProducts = widget.products.where((product) {
       final categoryMatch = selectedCategory == 'Tümü' || product.category == selectedCategory;
@@ -56,7 +68,7 @@ class _ProductsPageState extends State<ProductsPage> {
         ],
       ),
       body: Padding(
-        padding: const EdgeInsets.all(12),
+        padding: EdgeInsets.symmetric(horizontal: sidePadding, vertical: 12),
         child: Column(
           children: [
             TextField(
@@ -91,11 +103,11 @@ class _ProductsPageState extends State<ProductsPage> {
               child: filteredProducts.isEmpty
                   ? const Center(child: Text('Aradığın ürün bulunamadı.'))
                   : GridView.builder(
-                      gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-                        crossAxisCount: 2,
+                      gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                        crossAxisCount: columns,
                         crossAxisSpacing: 8,
                         mainAxisSpacing: 8,
-                        mainAxisExtent: 230,
+                        mainAxisExtent: width >= 600 ? 280 : 230,
                       ),
                       itemCount: filteredProducts.length,
                       itemBuilder: (context, index) {

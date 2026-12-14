@@ -68,6 +68,18 @@ class _HomePageState extends State<HomePage> {
 
   @override
   Widget build(BuildContext context) {
+    // Ekran genişliğine göre sütun sayısı ve kenar boşluğu.
+    final width = MediaQuery.sizeOf(context).width;
+    int columns = 2;
+    if (width < 330) {
+      columns = 1;
+    } else if (width >= 900) {
+      columns = 4;
+    } else if (width >= 600) {
+      columns = 3;
+    }
+    final sidePadding = width > 1100 ? (width - 1100) / 2 + 12 : 12.0;
+
     final featured = products.where((p) => [9, 5, 13, 17].contains(p.id)).toList();
     final colors = [
       const Color(0xFFB4363B),
@@ -109,7 +121,7 @@ class _HomePageState extends State<HomePage> {
                   ),
                 )
               : ListView(
-                  padding: const EdgeInsets.all(12),
+                  padding: EdgeInsets.symmetric(horizontal: sidePadding, vertical: 12),
                   children: [
                     // Banner ve ürünlere geçiş butonu.
                     Container(
@@ -144,7 +156,8 @@ class _HomePageState extends State<HomePage> {
                           ),
                           Expanded(
                             child: Image.asset('assets/images/banner.png',
-                                height: 176, fit: BoxFit.cover),
+                                height: width >= 600 ? 230 : 176,
+                                fit: width >= 600 ? BoxFit.contain : BoxFit.cover),
                           ),
                         ],
                       ),
@@ -181,11 +194,11 @@ class _HomePageState extends State<HomePage> {
                       shrinkWrap: true,
                       physics: const NeverScrollableScrollPhysics(),
                       itemCount: featured.length,
-                      gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-                        crossAxisCount: 2,
+                      gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                        crossAxisCount: columns,
                         crossAxisSpacing: 10,
                         mainAxisSpacing: 10,
-                        mainAxisExtent: 190,
+                        mainAxisExtent: width >= 600 ? 260 : 190,
                       ),
                       itemBuilder: (context, index) {
                         final product = featured[index];

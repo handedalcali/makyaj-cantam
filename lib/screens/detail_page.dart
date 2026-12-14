@@ -12,6 +12,9 @@ class DetailPage extends StatefulWidget {
 class _DetailPageState extends State<DetailPage> {
   @override
   Widget build(BuildContext context) {
+    final width = MediaQuery.sizeOf(context).width;
+    final sidePadding = width > 700 ? (width - 700) / 2 + 16 : 16.0;
+
     // Önceki sayfadan Route Arguments ile gönderilen ürün.
     final product = ModalRoute.of(context)!.settings.arguments as Product;
     final count = widget.cart.where((item) => item.id == product.id).length;
@@ -19,7 +22,7 @@ class _DetailPageState extends State<DetailPage> {
     return Scaffold(
       appBar: AppBar(title: const Text('Ürün Detayı')),
       body: ListView(
-        padding: const EdgeInsets.all(16),
+        padding: EdgeInsets.symmetric(horizontal: sidePadding, vertical: 16),
         children: [
           Image.asset(product.image, height: 260, fit: BoxFit.contain),
           const SizedBox(height: 16),
